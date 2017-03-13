@@ -9,7 +9,7 @@ I love servers. I love playing on them, and I love supporting them. So I am here
  * I do all my testing with Spongeforge for maximum server compatibility. Are you using a Sponge Plugin on your server that you feel I could integrate with better? Let me know.
  * Any Sponge Issues please feel free to report here, tag the issue with `[Sponge]` so I know to set aside a few hours to do up a proper bug report.
 * Scripts: If you have any server side scripts you would like to share I will love to take a look over them to see if I can add them to the pack (Might require slight modifications.)
-* Configs. Let me know if there are any configs that would benefit servers.
+* Configs. Let me know if there are any config changes I can implement that would benefit servers.
 
 ## For Me
 I have a specific idea in my head when I was creating this pack. For this to work and have the pack induce full on rage in the player base, I have a few requests for you about your server. (Obviously I won't tell you what to do, but I am asking) 
