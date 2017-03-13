@@ -1,3 +1,5 @@
-<center>![](https://github.com/MyM-ModpackTeam/AngerManagement/blob/master/media/400x200_banner.png)</center>
+![](https://github.com/MyM-ModpackTeam/AngerManagement/blob/master/media/400x200_banner.png)
 
-# <center>Welcome to Anger Management</center>
+# Welcome to Anger Management
+
+A pack designed to make you quit.
