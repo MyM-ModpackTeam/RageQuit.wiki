@@ -21,3 +21,5 @@ There are some commands and features I would ask you to disable on this pack. I'
 * Homes. Homes defeat one of the main points of the pack. Please do not give players homes.
 * Markets. I've included a currence mod. Please use it. NO Mystical Item Movement outside of mod added items.
 * Other custom commands. Really, this is supposed to be played legit. So All I ask is that you make them play that way. Also, Don't lock things behind a paywall. That's a douche bag move.
+
+Basically, If they can not do it with an item in game, please do not give them the ability to do it. So no flight, no homes, no teleportation. Explosions HAVE to be turned on or you can not get some ores required for progression.
